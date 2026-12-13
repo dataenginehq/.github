@@ -14,7 +14,7 @@ DataEngine builds reliable data quality, automation testing, and workflow safety
 | [Supplier Margin Impact](https://apify.com/dataengine/supplier-margin-impact) | Compare supplier quotes and rank SKUs by projected gross-profit loss. | [Sample report](https://github.com/dataenginehq/dataengine-examples/tree/main/audits/supplier-margin-impact) |
 | [Demand vs Sell-through Monitor](https://apify.com/dataengine/demand-sell-through-monitor) | Compare search-interest trends with unit sales to spot demand gaps. | [Sample report](https://github.com/dataenginehq/dataengine-examples/tree/main/audits/demand-sell-through-monitor) |
 
-[Preview PDF Supplier Price List Extractor](https://github.com/dataenginehq/dataengine-examples/tree/main/monitor-and-extract/pdf-supplier-price-extractor) while its Apify publication is pending.
+[PDF Supplier Price List Extractor](https://apify.com/dataengine/pdf-supplier-price-extractor) extracts reviewable SKU and pack costs. [Synthetic demo and n8n](https://github.com/dataenginehq/dataengine-examples/tree/main/monitor-and-extract/pdf-supplier-price-extractor).
 
 ## Guides
 
